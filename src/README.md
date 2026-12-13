@@ -1,0 +1,2 @@
+This is a simulation of a bioreactor using python. It solves a system of 5 ODEs to accout for Volume, Biomass, Glucose, Lactate, and Productivity. The constants used in this simulation apply to Chinese Hamster Ovary (CHO) cells, so this is effectively a simulation of a CHO bioreactor. Nonetheless, the principles apply to any kind of bioreactor.
+There are two python files in this repository. The first is parameters.py, which contains the constants and initial conditions the simulation uses. In bioreactor_sim.py lay the functions that define the ODEs, solve, and plot results.
